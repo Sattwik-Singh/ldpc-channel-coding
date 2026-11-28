@@ -1,0 +1,17 @@
+seed=1
+Hamming(7,4) sanity checks passed
+
+[Hamming(7,4), rate 4/7]
+BSC p=0.01: uncoded BER=0.0100  coded info BER=0.00084  blocks=200000
+BSC p=0.05: uncoded BER=0.0500  coded info BER=0.01934  blocks=200000
+BI-AWGN Eb/N0=2 dB: uncoded BER=3.75e-02  Hamming (hard) BER=5.50e-02  blocks=400000
+BI-AWGN Eb/N0=4 dB: uncoded BER=1.25e-02  Hamming (hard) BER=1.60e-02  blocks=400000
+BI-AWGN Eb/N0=6 dB: uncoded BER=2.39e-03  Hamming (hard) BER=2.33e-03  blocks=400000
+
+[LDPC (3,6) regular, n=1200, checks=600]
+GF(2) rank of H = 600, so actual dimension k=600, rate=0.5000
+Sum-product, 50 iterations, all-zero codeword, BI-AWGN
+Eb/N0=1.5 dB: uncoded BER(theory)=4.64e-02  LDPC BER=1.19e-02  block error rate=0.1863  blocks=6000
+Eb/N0=2.0 dB: uncoded BER(theory)=3.75e-02  LDPC BER=7.28e-04  block error rate=0.0138  blocks=6000
+Eb/N0=2.5 dB: uncoded BER(theory)=2.97e-02  LDPC BER=1.13e-05  block error rate=0.0002  blocks=6000
+Eb/N0=3.0 dB: uncoded BER(theory)=2.29e-02  LDPC BER=0.00e+00  block error rate=0.0000  blocks=6000
